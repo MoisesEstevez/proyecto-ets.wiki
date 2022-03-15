@@ -1,1 +1,0 @@
-![](https://github.com/MoisesEstevez/proyecto-ets/blob/main/img/Diagramarestaurante.png)
