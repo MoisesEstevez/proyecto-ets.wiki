@@ -2,7 +2,7 @@
   <img src="https://github.com/MoisesEstevez/proyecto-ets/blob/main/img/PortadaRestaurante.png">
 </p>
 
-## Índice
+## _Índice_
 - **[Introducción](#introducción)**
 - **[Instalación del Sistema](#instalación-del-sistema)**
 ## _Introducción_
