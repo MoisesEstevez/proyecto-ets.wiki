@@ -5,16 +5,8 @@
 
   
 # _Alchemy_ #
-A continuación apareceran las partes que conforman este proyecto, realizando una breve descripción de cada uno de ellos.
+Nuestro proyecto es una aplicación que puede ser utilizadas tanto por los camareros de un restaurante, para realizar las comandas y que estas comandas lleguen a la cocina automáticamente, como por los clientes para realizar los pedidos a domicilio.
 
-  
-## [*Manual del Usuario*](https://github.com/MoisesEstevez/proyecto-ets/wiki/Manual-del-Usuario) ##
-  
-## [*Manual del Programador*](https://github.com/MoisesEstevez/proyecto-ets/wiki/Manual-del-Programador) ##
-  
-## [*Diagrama de casos de uso*](https://github.com/MoisesEstevez/proyecto-ets/wiki/Diagrama-de-Casos-de-Uso) ##
-    
-## [*Diagrama de clases de uso*](https://github.com/MoisesEstevez/proyecto-ets/wiki/Diagrama-de-Casos-de-Uso) ##
-
+El objetivo principal de la aplicación es dar a nuestros clientes, tanto para las empresas como para sus clientes, una herramienta que permita realizar una ayuda en el trabajo para los empleados y una manera sencilla de pedir a domocilio en el caso de sus clientes.
 
 
