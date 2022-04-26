@@ -12,3 +12,5 @@
 * [Home](https://github.com/MoisesEstevez/proyecto-ets/wiki/Home-En)
 * [Use Case Diagram](https://github.com/MoisesEstevez/proyecto-ets/wiki/Use-Case-Diagram)
 * [Class Diagram](https://github.com/MoisesEstevez/proyecto-ets/wiki/Class-Diagram)
+
+***
