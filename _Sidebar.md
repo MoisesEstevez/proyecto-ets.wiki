@@ -1,6 +1,6 @@
 
 ***
- :es: Español 
+:es: Español 
 * [Home](https://github.com/MoisesEstevez/proyecto-ets/wiki)
 * [Diagrama de Casos de Uso](https://github.com/MoisesEstevez/proyecto-ets/wiki/Diagrama-de-Casos-de-Uso)
 * [Diagrama de Clases](https://github.com/MoisesEstevez/proyecto-ets/wiki/Diagrama-de-Clases)
@@ -8,3 +8,7 @@
 * [Manual del Usuario](https://github.com/MoisesEstevez/proyecto-ets/wiki/Manual-del-Usuario)
 
 ***
+:gb: English
+* [Home](https://github.com/MoisesEstevez/proyecto-ets/wiki/Home-En)
+* [Use Case Diagram](https://github.com/MoisesEstevez/proyecto-ets/wiki/Use-Case-Diagram)
+* [Class Diagram](https://github.com/MoisesEstevez/proyecto-ets/wiki/Class-Diagram)
