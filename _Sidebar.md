@@ -9,7 +9,7 @@
 
 ***
 :gb: English
-* [Home](https://github.com/MoisesEstevez/proyecto-ets/wiki/Home-En)
+* [Home](https://github.com/MoisesEstevez/proyecto-ets/wiki/Home-English)
 * [Use Case Diagram](https://github.com/MoisesEstevez/proyecto-ets/wiki/Use-Case-Diagram)
 * [Class Diagram](https://github.com/MoisesEstevez/proyecto-ets/wiki/Class-Diagram)
 * [Programmer's Manual](https://github.com/MoisesEstevez/proyecto-ets/wiki/Programmer's-Manual)
