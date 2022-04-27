@@ -17,6 +17,7 @@ y que estas comandas lleguen a la cocina automáticamente, como por los clientes
 La aplicación va a necesitar una serie de requerimientos para que pueda realizar sus funciones, como son:
 * Acceso a internet
 * Tener activada la localización (Para los clientes)
+* Tener descargado Java (versión 8 o superior)
 ## _Diagrama general del sistema_
 ## _Diagrama particular detallado_
 ## _Explicación genérica de las fases del sistema_
